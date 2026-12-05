@@ -20,7 +20,7 @@ get_controls
 GAMEDIR=/$directory/ports/pancitomerge
 godot_runtime="godot_4.6.3"
 godot_executable="godot463.${DEVICE_ARCH}"
-pck_filename="PancitoMerge-patched.pck"
+pck_filename="PancitoMerge.pck"
 gptk_filename="Controls.ini"
 
 # Logging
@@ -67,25 +67,19 @@ $ESUDO mount "$controlfolder/libs/${godot_runtime}.squashfs" "${godot_dir}"
 cd $GAMEDIR
 
 
-# Patch
-if [ -f "$GAMEDIR/PancitoMerge.pck" ]; then
-  $controlfolder/xdelta3 -d -s "$GAMEDIR/PancitoMerge.pck" "$GAMEDIR/screenshot_patch.xdelta" "$GAMEDIR/PancitoMerge-patched.pck"
-  rm -f "$GAMEDIR/PancitoMerge.pck"
-fi
-
 
 # Starts gptokeyb
-$GPTOKEYB2 "$godot_executable" \
-    -c "$GAMEDIR/$gptk_filename" &
+$GPTOKEYB2 "$godot_executable" -x &
 pm_platform_helper "$GAMEDIR/$godot_executable"
 
 # Start Westonpack and Godot
-$ESUDO env $weston_dir/westonwrap.sh headless noop kiosk crusty_x11egl \
+$ESUDO env WRAPPED_PRELOAD_PANFROST="$GAMEDIR/libs/libcrusty.so" CRUSTY_BLOCK_INPUT=1 $weston_dir/westonwrap.sh headless noop kiosk crusty_x11egl \
 XDG_DATA_HOME=$CONFDIR $godot_dir/$godot_executable \
 --resolution ${DISPLAY_WIDTH}x${DISPLAY_HEIGHT} -f \
---rendering-driver opengl3_es --audio-driver ALSA --main-pack $GAMEDIR/$pck_filename
+--rendering-driver opengl3_es --audio-driver ALSA --main-pack $GAMEDIR/gamedata/$pck_filename
 
-# Clean up after ourselves
+
+# Clean up
 $ESUDO $weston_dir/westonwrap.sh cleanup
 if [[ "$PM_CAN_MOUNT" != "N" ]]; then
     $ESUDO umount "${weston_dir}"
