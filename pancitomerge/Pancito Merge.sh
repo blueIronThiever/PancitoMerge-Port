@@ -69,7 +69,7 @@ cd $GAMEDIR
 
 
 # Starts gptokeyb
-$GPTOKEYB2 "$godot_executable" -x &
+$GPTOKEYB2 godot463 -x &
 pm_platform_helper "$GAMEDIR/$godot_executable"
 
 # Start Westonpack and Godot
