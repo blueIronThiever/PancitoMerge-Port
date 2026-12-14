@@ -21,7 +21,6 @@ GAMEDIR=/$directory/ports/pancitomerge
 godot_runtime="godot_4.6.3"
 godot_executable="godot463.${DEVICE_ARCH}"
 pck_filename="PancitoMerge.pck"
-gptk_filename="Controls.ini"
 
 # Logging
 > "$GAMEDIR/log.txt" && exec > >(tee "$GAMEDIR/log.txt") 2>&1
