@@ -79,17 +79,3 @@ home/TuUsuario/.local/share/Steam/steamapps/common/PancitoMerge/PancitoMerge.pck
 
 Prueba el port en tu consoloa y reporta cualquier bug Usando la plantilla de bugs en el menú de [Issues](https://github.com/blueIronThiever/PancitoMerge-Port/issues) dentro de este repositorio.
 También, si no hay errores puedes reportar que todo está bien usando la pantilla report en el menú de issues [Issues](https://github.com/blueIronThiever/PancitoMerge-Port/issues)
-
-Agregué la capacidad de tomar capturas dentro del juego las cuales te pueden servir para reportar errores
-
-Para tomar capturas usa:
-
-| Botón | Acción |
-|--|--|
-| SELECT | Capturar pantalla |
-
-Las capturas las puedes encontrar en tu consola, dentro de la carpeta:
-
-```
-.../ports/pancitomerge/conf/godot/app_userdata/PancitoMerge/
-```
