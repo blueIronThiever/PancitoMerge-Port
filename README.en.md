@@ -5,10 +5,10 @@
 ## Port Status
 
 **CFW Tests:**
-[] AmberELEC , [✅] dArkOS , [] MuOS, [✅] ROCKNIX, [] Libmali, [] Panfrost, [] Adreno , [] Knulli
+[✅]] AmberELEC , [✅] dArkOS , [✅]] MuOS, [✅] ROCKNIX, [] Libmali, [] Panfrost, [✅]] Adreno , [✅]] Knulli
 
 **Resolutions:**
-[] 480x320, [] 640x480 , [✅] 720x720 (RGB30), [✅] Higher resolutions
+[] 480x320, [✅]] 640x480 , [✅] 720x720 (RGB30), [✅] Higher resolutions
 
 
 ## Notes
