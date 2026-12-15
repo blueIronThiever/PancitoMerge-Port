@@ -71,17 +71,6 @@ home/TuUsuario/.local/share/Steam/steamapps/common/PancitoMerge/PancitoMerge.pck
 Test the port in your console and report any bug using the bug template into [Issues](https://github.com/blueIronThiever/PancitoMerge-Port/issues) menu
 
 If there is no bug, please make a report with the report template into Issues menu.
-
-I have added a screenshot capture feature into the port. Use it in your reports
-
-The screen capture combo is:
-
-| Button | Action            |
-| ------ | ----------------- |
-| SELECT | Snapshot |
-
-The snapshot must be in your console, into the following folder:
-
 ```
 .../ports/pancitomerge/conf/godot/app_userdata/PancitoMerge/
 ```
